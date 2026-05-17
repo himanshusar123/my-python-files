@@ -8,3 +8,5 @@
 
 - C:\Users\Himanshu Sardana\eigent\himanshusar123\project_1779001018097-9363\task_1779001289825-7898\secrets_rescan.py: Script that rescans the repo for likely secrets across *.py and common config/text files, producing a verifiable JSON report (coverage + patterns + findings).
 
+- C:\Users\Himanshu Sardana\eigent\himanshusar123\project_1779001018097-9363\task_1779001289825-7898\.gitignore: Python-on-Windows .gitignore created for the local repo.
+
